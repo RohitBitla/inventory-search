@@ -10,7 +10,7 @@ function App() {
 
   const handleSearch = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/search", {
+      const res = await axios.get("https://inventory-search-chpv.onrender.com", {
         params: { q, category, minPrice, maxPrice },
       });
       setResults(res.data);

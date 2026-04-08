@@ -10,9 +10,9 @@ function App() {
 
   const handleSearch = async () => {
     try {
-      const res = await axios.get("https://inventory-search-chpv.onrender.com", {
-        params: { q, category, minPrice, maxPrice },
-      });
+    const res = await axios.get("https://inventory-search-chpv.onrender.com/search", {
+  params: { q, category, minPrice, maxPrice },
+});
       setResults(res.data);
     } catch (err) {
       alert(err.response?.data?.message || "Error");
